@@ -1,0 +1,51 @@
+# Default configuration for GAN training
+defaults:
+  - _self_
+  - model: basic
+  - dataset: mnist
+  - training: basic
+  - evaluation: default
+
+# Experiment settings
+experiment:
+  name: "gan_stabilization_experiment"
+  version: "1.0"
+  tags: ["gan", "stabilization", "mnist"]
+
+# Paths
+paths:
+  data_dir: "./data"
+  output_dir: "./outputs"
+  checkpoint_dir: "./checkpoints"
+  log_dir: "./logs"
+
+# Device settings
+device:
+  auto: true
+  cuda: true
+  mps: true
+
+# Random seed
+seed: 42
+
+# Logging
+logging:
+  level: INFO
+  log_every_n_steps: 100
+  save_every_n_epochs: 10
+  generate_samples_every_n_epochs: 10
+
+# Model checkpointing
+checkpointing:
+  save_best: true
+  save_last: true
+  monitor: "fid_score"
+  mode: "min"
+  save_top_k: 3
+
+# Visualization
+visualization:
+  save_samples: true
+  num_samples: 64
+  nrow: 8
+  figsize: [10, 10]

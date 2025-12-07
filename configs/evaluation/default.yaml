@@ -1,0 +1,20 @@
+# Evaluation configurations
+
+# Default evaluation
+default:
+  metrics:
+    - "inception_score"
+    - "fid_score"
+    - "precision_recall"
+    - "lpips"
+  
+  batch_size: 32
+  num_samples: 1000
+  
+  # Evaluation frequency
+  eval_every_n_epochs: 10
+  
+  # Sample generation
+  generate_samples: true
+  num_sample_images: 64
+  sample_nrow: 8

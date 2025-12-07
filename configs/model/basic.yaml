@@ -1,0 +1,40 @@
+# Model configurations
+
+# Basic GAN model
+basic:
+  generator:
+    type: "Generator"
+    z_dim: 100
+    img_size: 28
+    channels: 1
+  
+  discriminator:
+    type: "Discriminator"
+    img_size: 28
+    channels: 1
+
+# Spectral Normalization GAN
+spectral_norm:
+  generator:
+    type: "SpectralNormGenerator"
+    z_dim: 100
+    img_size: 28
+    channels: 1
+  
+  discriminator:
+    type: "SpectralNormDiscriminator"
+    img_size: 28
+    channels: 1
+
+# Deep Convolutional GAN
+dcgan:
+  generator:
+    type: "DCGenerator"
+    z_dim: 100
+    img_size: 64
+    channels: 3
+  
+  discriminator:
+    type: "DCDiscriminator"
+    img_size: 64
+    channels: 3

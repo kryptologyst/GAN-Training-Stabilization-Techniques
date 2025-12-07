@@ -1,0 +1,40 @@
+# Training configurations
+
+# Basic training
+basic:
+  trainer_type: "GANTrainer"
+  num_epochs: 100
+  lr_g: 0.0002
+  lr_d: 0.0002
+  betas: [0.5, 0.999]
+  z_dim: 100
+  n_critic: 1
+
+# Stabilized training with WGAN-GP
+stabilized:
+  trainer_type: "StabilizedGANTrainer"
+  num_epochs: 100
+  lr_g: 0.0001
+  lr_d: 0.0004
+  betas: [0.0, 0.99]
+  z_dim: 100
+  n_critic: 5
+  lambda_gp: 10.0
+  lambda_r1: 10.0
+  lambda_r2: 0.0
+  ema_decay: 0.999
+
+# Training with data augmentation
+augmented:
+  trainer_type: "DataAugmentationTrainer"
+  num_epochs: 100
+  lr_g: 0.0001
+  lr_d: 0.0004
+  betas: [0.0, 0.99]
+  z_dim: 100
+  n_critic: 5
+  lambda_gp: 10.0
+  lambda_r1: 10.0
+  lambda_r2: 0.0
+  ema_decay: 0.999
+  augment_prob: 0.5

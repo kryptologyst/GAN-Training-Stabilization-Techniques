@@ -1,0 +1,51 @@
+# Dataset configurations
+
+# MNIST dataset
+mnist:
+  name: "mnist"
+  img_size: 28
+  channels: 1
+  batch_size: 64
+  num_workers: 4
+  augment: false
+  normalize: true
+
+# Fashion-MNIST dataset
+fashion_mnist:
+  name: "fashion_mnist"
+  img_size: 28
+  channels: 1
+  batch_size: 64
+  num_workers: 4
+  augment: false
+  normalize: true
+
+# CIFAR-10 dataset
+cifar10:
+  name: "cifar10"
+  img_size: 32
+  channels: 3
+  batch_size: 64
+  num_workers: 4
+  augment: true
+  normalize: true
+
+# CelebA dataset
+celeba:
+  name: "celeba"
+  img_size: 64
+  channels: 3
+  batch_size: 32
+  num_workers: 4
+  augment: true
+  normalize: true
+
+# Synthetic dataset
+synthetic:
+  name: "synthetic"
+  img_size: 28
+  channels: 1
+  batch_size: 64
+  num_workers: 4
+  augment: false
+  normalize: true
